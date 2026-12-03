@@ -39,4 +39,4 @@
 
 ## 联系方式 / Contact
 
-技术支持：wuunicorn@gmail.com
+技术支持：hello@u3guang.xin
