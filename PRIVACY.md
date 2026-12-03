@@ -50,4 +50,4 @@ Our services are not intended for children under 13. If you are a parent and fin
 ## 联系我们 / Contact Us
 
 如果您对本隐私政策有任何疑问，请联系我们：
-- 邮箱 / Email：wuunicorn@gmail.com
+- 邮箱 / Email：hello@u3guang.xin
